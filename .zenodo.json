@@ -1,0 +1,40 @@
+{
+  "title": "AI API Prices Dataset: Daily Multi-Provider LLM, Image, Video, Audio, Embedding and Search Rates",
+  "upload_type": "dataset",
+  "description": "Normalized daily list prices for 2,000+ AI models and 3,100+ API offers across 59 providers and 7 modalities (text, image, video, transcription, text-to-speech, embedding, web search), maintained by AISelect.online (https://aiselect.online). One row per model and provider with normalized USD list rates in each modality's natural unit, official provider source_url, upstream open dataset (LiteLLM / models.dev), first_seen_at, and last_changed_at. Automated publication guards require price changes to persist across two consecutive daily runs before publishing. Includes CSV/JSON snapshots, daily Git commit price history, and an MIT-licensed MCP server. Canonical documentation and methodology: https://aiselect.online/open-data and https://aiselect.online/methodology.",
+  "creators": [
+    {
+      "name": "Schmid, Martin",
+      "affiliation": "AISelect.online"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "artificial intelligence",
+    "llm",
+    "api pricing",
+    "inference costs",
+    "machine learning",
+    "open data",
+    "benchmarking",
+    "mcp"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://aiselect.online/open-data",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/AiSelectOnline/ai-api-prices",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/aiselect/ai-api-prices-llm-image-video-audio-and-search",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

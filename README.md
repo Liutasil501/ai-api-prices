@@ -113,7 +113,7 @@ This repository is also an [MCP](https://modelcontextprotocol.io) server, so Cla
 **Claude Code**
 
 ```bash
-claude mcp add ai-api-prices -- npx -y github:Liutasil501/ai-api-prices
+claude mcp add ai-api-prices -- npx -y ai-api-prices
 ```
 
 **Claude Desktop, Cursor and other clients** (`claude_desktop_config.json`, `.cursor/mcp.json`):
@@ -121,7 +121,17 @@ claude mcp add ai-api-prices -- npx -y github:Liutasil501/ai-api-prices
 ```json
 {
   "mcpServers": {
-    "ai-api-prices": { "command": "npx", "args": ["-y", "github:Liutasil501/ai-api-prices"] }
+    "ai-api-prices": { "command": "npx", "args": ["-y", "ai-api-prices"] }
+  }
+}
+```
+
+**Hosted remote MCP (zero-install Streamable HTTP)**
+
+```json
+{
+  "mcpServers": {
+    "aiselect": { "type": "http", "url": "https://aiselect.online/api/mcp" }
   }
 }
 ```

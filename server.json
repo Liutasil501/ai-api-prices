@@ -8,8 +8,17 @@
     "url": "https://github.com/Liutasil501/ai-api-prices",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ai-api-prices",
+      "version": "1.0.2",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    },
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/Liutasil501/ai-api-prices/releases/download/v1.0.2/ai-api-prices-mcp.mcpb",
@@ -18,6 +27,12 @@
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiselect.online/api/mcp"
     }
   ]
 }

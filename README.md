@@ -11,6 +11,7 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 [![License: MIT](https://img.shields.io/badge/license-MIT-0d1311)](LICENSE)
 [![Explore on AISelect.online](https://img.shields.io/badge/explore-aiselect.online-2f9e6e)](https://aiselect.online)
 [![ai-api-prices MCP server on Glama](https://glama.ai/mcp/servers/Liutasil501/ai-api-prices/badges/score.svg)](https://glama.ai/mcp/servers/Liutasil501/ai-api-prices)
+[![mcptry](https://mcptry.com/badge/io.github.Liutasil501/ai-api-prices)](https://mcptry.com/servers/io.github.Liutasil501/ai-api-prices)
 
 [**Explore the data**](https://aiselect.online) · [JSON](ai-api-prices.json) · [CSV](ai-api-prices.csv) · [Price changes](https://aiselect.online/changes) · [Methodology](https://aiselect.online/methodology)
 

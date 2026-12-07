@@ -4,11 +4,23 @@
   "title": "AI API Prices",
   "description": "Daily AI API list prices across 50+ providers: LLM, image, video, speech, search and embeddings.",
   "websiteUrl": "https://aiselect.online/open-data",
+  "icons": [
+    {
+      "src": "https://aiselect.online/apple-icon",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://aiselect.online/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Liutasil501/ai-api-prices",
     "source": "github"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "packages": [
     {
       "registryType": "npm",

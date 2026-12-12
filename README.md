@@ -22,13 +22,13 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 The same open-weight model often costs several times more at one provider than at another, and nobody publishes those prices side by side. This repository does, every day, as plain files you can load into a spreadsheet, a notebook or your own app.
 
 <!-- stats:start -->
-**3,152 prices** for **2,052 models** from **60 providers**, last updated **2026-12-10**.
+**3,163 prices** for **2,066 models** from **60 providers**, last updated **2026-12-11**.
 
 | Category | Prices | Models | Providers |
 |---|---:|---:|---:|
-| LLM / text | 1,934 | 1,000 | 40 |
-| Image generation | 691 | 604 | 12 |
-| Video generation | 370 | 318 | 10 |
+| LLM / text | 1,941 | 1,011 | 40 |
+| Image generation | 692 | 604 | 12 |
+| Video generation | 373 | 321 | 10 |
 | Speech-to-text | 10 | 9 | 7 |
 | Text-to-speech | 48 | 46 | 10 |
 | Web search | 20 | 7 | 14 |
@@ -44,7 +44,7 @@ The ten most widely sold models today, from the cheapest to the most expensive p
 |---|---:|---|---:|---|---:|
 | [gpt-oss-120b](https://aiselect.online/models/gpt-oss-120b) | 20 | W&B Inference (CoreWeave) $0.065 | $0.26 | Cloudflare Workers AI $0.45 | **6.9×** |
 | [GLM-5.3](https://aiselect.online/models/glm-5-3) | 18 | DeepInfra $1.05 | $2.15 | Amazon Bedrock $2.58 | **2.5×** |
-| [Llama-3.3-70B-Instruct](https://aiselect.online/models/llama3-3-70b-instruct) | 15 | Nebius Token Factory $0.20 | $0.72 | Scaleway $0.98 | **4.9×** |
+| [Llama-3.3-70B-Instruct](https://aiselect.online/models/llama3-3-70b-instruct) | 15 | Nebius Token Factory $0.20 | $0.72 | Scaleway $0.97 | **4.9×** |
 | [DeepSeek V4.1 Flash 1017](https://aiselect.online/models/deepseek-v4-1-flash-1017) | 14 | DeepInfra $0.21 | $0.52 | Databricks $0.53 | **2.5×** |
 | [GLM-5.3-Flash](https://aiselect.online/models/glm-5-3-flash) | 14 | GMI Cloud $0.12 | $0.24 | Databricks $0.24 | **2.0×** |
 | [GLM-5.2](https://aiselect.online/models/glm-5-2) | 13 | W&B Inference (CoreWeave) $1.07 | $2.15 | Z.ai $2.15 | **2.0×** |

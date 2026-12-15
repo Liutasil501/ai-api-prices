@@ -22,11 +22,11 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 The same open-weight model often costs several times more at one provider than at another, and nobody publishes those prices side by side. This repository does, every day, as plain files you can load into a spreadsheet, a notebook or your own app.
 
 <!-- stats:start -->
-**3,173 prices** for **2,072 models** from **60 providers**, last updated **2026-12-13**.
+**3,172 prices** for **2,071 models** from **60 providers**, last updated **2026-12-14**.
 
 | Category | Prices | Models | Providers |
 |---|---:|---:|---:|
-| LLM / text | 1,949 | 1,015 | 40 |
+| LLM / text | 1,948 | 1,014 | 40 |
 | Image generation | 692 | 604 | 12 |
 | Video generation | 375 | 323 | 10 |
 | Speech-to-text | 10 | 9 | 7 |
@@ -51,7 +51,7 @@ The ten most widely sold models today, from the cheapest to the most expensive p
 | [gpt-oss-20b](https://aiselect.online/models/gpt-oss-20b) | 13 | W&B Inference (CoreWeave) $0.055 | $0.13 | Cloudflare Workers AI $0.23 | **4.1×** |
 | [Kimi K3](https://aiselect.online/models/kimi-k3) | 13 | SiliconFlow $5.40 | $6.00 | Together AI $6.00 | **1.1×** |
 | [DeepSeek V4 Flash 0731](https://aiselect.online/models/deepseek-v4-flash-0731) | 11 | DeepInfra $0.090 | $0.33 | Novita AI $0.66 | **7.3×** |
-| [Kimi K3.1 Pro](https://aiselect.online/models/kimi-k3-1-pro) | 11 | DeepInfra $3.80 | $4.00 | Microsoft Azure AI Foundry $4.60 | **1.2×** |
+| [Kimi K3.1 Pro](https://aiselect.online/models/kimi-k3-1-pro) | 11 | Alibaba Cloud Model Studio $3.78 | $4.00 | Microsoft Azure AI Foundry $4.60 | **1.2×** |
 
 *Blended list price per 1M tokens (3 input : 1 output), standard tier. The ten models sold by the most providers; typical is the median provider.*
 <!-- gaps:end -->

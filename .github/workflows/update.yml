@@ -14,11 +14,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Download
         run: |
-          curl -fsS https://aiselect.online/data/ai-api-prices.json -o ai-api-prices.json.new
-          curl -fsS https://aiselect.online/data/ai-api-prices.csv -o ai-api-prices.csv
+          curl -fsS --retry 5 --retry-delay 10 --retry-all-errors https://aiselect.online/data/ai-api-prices.json -o ai-api-prices.json.new
+          curl -fsS --retry 5 --retry-delay 10 --retry-all-errors https://aiselect.online/data/ai-api-prices.csv -o ai-api-prices.csv
           # Sanity check before replacing the committed file.
           python3 -c "import json,sys; d=json.load(open('ai-api-prices.json.new')); sys.exit(0 if d.get('count',0) > 500 else 1)"
           mv ai-api-prices.json.new ai-api-prices.json

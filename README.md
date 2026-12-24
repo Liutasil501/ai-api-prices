@@ -22,13 +22,13 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 The same open-weight model often costs several times more at one provider than at another, and nobody publishes those prices side by side. This repository does, every day, as plain files you can load into a spreadsheet, a notebook or your own app.
 
 <!-- stats:start -->
-**3,222 prices** for **2,101 models** from **61 providers**, last updated **2026-12-23**.
+**3,227 prices** for **2,102 models** from **61 providers**, last updated **2026-12-24**.
 
 | Category | Prices | Models | Providers |
 |---|---:|---:|---:|
-| LLM / text | 1,978 | 1,028 | 41 |
+| LLM / text | 1,980 | 1,026 | 41 |
 | Image generation | 700 | 612 | 12 |
-| Video generation | 386 | 330 | 10 |
+| Video generation | 389 | 333 | 10 |
 | Speech-to-text | 10 | 9 | 7 |
 | Text-to-speech | 49 | 47 | 10 |
 | Web search | 20 | 7 | 14 |
@@ -51,7 +51,7 @@ The ten most widely sold models today, from the cheapest to the most expensive p
 | [gpt-oss-20b](https://aiselect.online/models/gpt-oss-20b) | 13 | W&B Inference (CoreWeave) $0.055 | $0.13 | Cloudflare Workers AI $0.23 | **4.1×** |
 | [Kimi K3](https://aiselect.online/models/kimi-k3) | 13 | SiliconFlow $5.40 | $6.00 | Together AI $6.00 | **1.1×** |
 | [DeepSeek-V4.1-Flash](https://aiselect.online/models/deepseek-v4-1-flash) | 12 | DeepInfra $0.21 | $0.52 | Together AI $0.52 | **2.5×** |
-| [DeepSeek V4.1 Flash 1214](https://aiselect.online/models/deepseek-v4-1-flash-1214) | 11 | DeepInfra $0.15 | $0.44 | Novita AI $0.52 | **3.6×** |
+| [DeepSeek V4.1 Flash 1214](https://aiselect.online/models/deepseek-v4-1-flash-1214) | 12 | DeepInfra $0.15 | $0.44 | Novita AI $0.52 | **3.6×** |
 
 *Blended list price per 1M tokens (3 input : 1 output), standard tier. The ten models sold by the most providers; typical is the median provider.*
 <!-- gaps:end -->

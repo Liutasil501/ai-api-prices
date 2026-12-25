@@ -22,11 +22,11 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 The same open-weight model often costs several times more at one provider than at another, and nobody publishes those prices side by side. This repository does, every day, as plain files you can load into a spreadsheet, a notebook or your own app.
 
 <!-- stats:start -->
-**3,227 prices** for **2,102 models** from **61 providers**, last updated **2026-12-24**.
+**3,229 prices** for **2,103 models** from **61 providers**, last updated **2026-12-25**.
 
 | Category | Prices | Models | Providers |
 |---|---:|---:|---:|
-| LLM / text | 1,980 | 1,026 | 41 |
+| LLM / text | 1,982 | 1,027 | 41 |
 | Image generation | 700 | 612 | 12 |
 | Video generation | 389 | 333 | 10 |
 | Speech-to-text | 10 | 9 | 7 |

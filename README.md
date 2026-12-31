@@ -22,12 +22,12 @@ LLMs, image and video generation, speech-to-text, text-to-speech, web search and
 The same open-weight model often costs several times more at one provider than at another, and nobody publishes those prices side by side. This repository does, every day, as plain files you can load into a spreadsheet, a notebook or your own app.
 
 <!-- stats:start -->
-**3,264 prices** for **2,126 models** from **61 providers**, last updated **2026-12-30**.
+**3,266 prices** for **2,130 models** from **61 providers**, last updated **2026-12-31**.
 
 | Category | Prices | Models | Providers |
 |---|---:|---:|---:|
-| LLM / text | 2,007 | 1,042 | 41 |
-| Image generation | 703 | 615 | 12 |
+| LLM / text | 2,006 | 1,043 | 41 |
+| Image generation | 706 | 618 | 12 |
 | Video generation | 390 | 334 | 10 |
 | Speech-to-text | 10 | 9 | 7 |
 | Text-to-speech | 49 | 47 | 10 |
@@ -43,9 +43,9 @@ The ten most widely sold models today, from the cheapest to the most expensive p
 | Model | Providers | Cheapest | Typical | Most expensive | Gap |
 |---|---:|---|---:|---|---:|
 | [gpt-oss-120b](https://aiselect.online/models/gpt-oss-120b) | 20 | W&B Inference (CoreWeave) $0.065 | $0.26 | Cloudflare Workers AI $0.45 | **6.9×** |
-| [GLM-5.3](https://aiselect.online/models/glm-5-3) | 19 | DeepInfra $1.05 | $2.15 | Amazon Bedrock $2.58 | **2.5×** |
+| [GLM-5.3](https://aiselect.online/models/glm-5-3) | 18 | DeepInfra $1.05 | $2.15 | Amazon Bedrock $2.58 | **2.5×** |
 | [GLM-5.3-Flash](https://aiselect.online/models/glm-5-3-flash) | 15 | GMI Cloud $0.12 | $0.24 | Databricks $0.24 | **2.0×** |
-| [Llama-3.3-70B-Instruct](https://aiselect.online/models/llama3-3-70b-instruct) | 15 | Nebius Token Factory $0.20 | $0.71 | Scaleway $0.96 | **4.9×** |
+| [Llama-3.3-70B-Instruct](https://aiselect.online/models/llama3-3-70b-instruct) | 15 | Nebius Token Factory $0.20 | $0.71 | Scaleway $0.95 | **4.8×** |
 | [DeepSeek V4.1 Flash 1017](https://aiselect.online/models/deepseek-v4-1-flash-1017) | 14 | DeepInfra $0.21 | $0.52 | Databricks $0.53 | **2.5×** |
 | [DeepSeek-V4.1-Flash](https://aiselect.online/models/deepseek-v4-1-flash) | 13 | DeepInfra $0.21 | $0.52 | Together AI $0.52 | **2.5×** |
 | [DeepSeek V4.1 Flash 1214](https://aiselect.online/models/deepseek-v4-1-flash-1214) | 13 | DeepInfra $0.15 | $0.44 | Novita AI $0.52 | **3.6×** |
